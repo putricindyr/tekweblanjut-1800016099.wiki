@@ -357,6 +357,8 @@
 
       ![96](https://user-images.githubusercontent.com/62317240/79002239-3c881800-7b7a-11ea-925b-4634e20587b6.PNG)
 
+      Sekian & Terimakasih :)
+
 
 
 
